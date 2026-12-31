@@ -250,8 +250,8 @@ describe("native Markdown review design", () => {
       expect(body).not.toContain("`P0: 0`");
       expect(body).not.toContain("`Security: 0`");
       expect(body.match(/<img alt="P2"/g)).toHaveLength(8);
-      expect(body.match(/@droid fix/g)).toHaveLength(1);
-      expect(body).not.toContain("@droid help");
+      expect(body.match(/\/droid fix/g)).toHaveLength(1);
+      expect(body).not.toContain("/droid help");
       expect(body).not.toContain("Why this was flagged");
       expect(body).not.toContain("<details open");
       const restored = decodeReviewState(body);

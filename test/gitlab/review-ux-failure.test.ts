@@ -110,7 +110,7 @@ describe("GitLab failed summary when the review does not fit", () => {
 
   it("advertises a retry that is not skipped on the head it saved as reviewed", () => {
     const body = renderGitlabSummary(overflowing());
-    const advertised = [...body.matchAll(/Comment `(@droid [^`]+)` to retry/g)];
+    const advertised = [...body.matchAll(/Comment `(\/droid [^`]+)` to retry/g)];
     expect(advertised).toHaveLength(1);
     const full = parseDroidCommand(advertised[0]![1]!)?.fullReview;
     const saved = decodeReviewState(body)!;

@@ -856,7 +856,7 @@ describe("failed summaries never hide findings", () => {
       );
       // A failed full review can leave the head already reviewed on both
       // platforms, so the advertised retry must not be skipped on it.
-      const retry = summary.match(/> Comment `(@droid [^`]+)` to retry\./)?.[1];
+      const retry = summary.match(/> Comment `(\/droid [^`]+)` to retry\./)?.[1];
       expect(
         planIncrementalReview({
           state: { head: HEAD },

@@ -346,7 +346,7 @@ export async function prepareTagExecution({
     });
   }
 
-  // @droid review or @droid (default) = code review only
+  // /droid review or /droid (default) = code review only
   if (
     commandContext?.command === "review" ||
     !commandContext ||

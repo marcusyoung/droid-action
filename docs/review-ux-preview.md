@@ -63,7 +63,7 @@ Check the legacy webhook key lookup, bind verification to the current tenant, an
 
 </details>
 
-<sub>Reply to a finding with a question, or comment `@droid fix` to apply valid fixes.</sub>
+<sub>Reply to a finding with a question, or comment `/droid fix` to apply valid fixes.</sub>
 
 ---
 
@@ -133,7 +133,7 @@ Check the legacy webhook key lookup, bind verification to the current tenant, an
 
 </details>
 
-<sub>Reply to a finding with a question, or comment `@droid fix` to apply valid fixes.</sub>
+<sub>Reply to a finding with a question, or comment `/droid fix` to apply valid fixes.</sub>
 
 <!-- droid-factory-fix:start -->
 
@@ -254,7 +254,7 @@ Check the legacy webhook key lookup, bind verification to the current tenant, an
 
 </details>
 
-<sub>Reply to a finding with a question, or comment `@droid fix` to apply valid fixes.</sub>
+<sub>Reply to a finding with a question, or comment `/droid fix` to apply valid fixes.</sub>
 
 ---
 
@@ -266,7 +266,7 @@ Check the legacy webhook key lookup, bind verification to the current tenant, an
 > [!WARNING]
 > **Droid couldn't finish this review.** The Factory API key is missing or expired.
 >
-> Update the FACTORY_API_KEY secret, then comment `@droid review` to retry. [View job](https://github.com/example/repo/actions/runs/123/job/456)
+> Update the FACTORY_API_KEY secret, then comment `/droid review` to retry. [View job](https://github.com/example/repo/actions/runs/123/job/456)
 
 #### 1 finding without an inline comment
 
@@ -293,7 +293,7 @@ Factory API 401: FACTORY_API_KEY=[REDACTED]
 > [!IMPORTANT]
 > **Review skipped:** Draft PR.
 >
-> Comment `@droid review --full` to request a full review. [View job](https://github.com/example/repo/actions/runs/123/job/456)
+> Comment `/droid review --full` to request a full review. [View job](https://github.com/example/repo/actions/runs/123/job/456)
 
 ---
 
@@ -378,7 +378,7 @@ Check the legacy webhook key lookup, bind verification to the current tenant, an
 
 2 optional suggestions on unchanged code were not posted.
 
-<sub>Reply to a finding with a question, or comment `@droid fix` to apply valid fixes.</sub>
+<sub>Reply to a finding with a question, or comment `/droid fix` to apply valid fixes.</sub>
 
 ---
 
@@ -451,7 +451,7 @@ Check the legacy webhook key lookup, bind verification to the current tenant, an
 
 </details>
 
-<sub>Reply to a finding with a question, or comment `@droid fix` to apply valid fixes.</sub>
+<sub>Reply to a finding with a question, or comment `/droid fix` to apply valid fixes.</sub>
 
 ---
 
@@ -662,7 +662,7 @@ Check the legacy webhook key lookup, bind verification to the current tenant, an
 
 </details>
 
-<sub>Reply to a finding with a question, or comment `@droid fix` to apply valid fixes.</sub>
+<sub>Reply to a finding with a question, or comment `/droid fix` to apply valid fixes.</sub>
 
 ---
 
@@ -763,7 +763,7 @@ Check the legacy webhook key lookup, bind verification to the current tenant, an
 
 </details>
 
-<sub>Reply to a finding with a question, or comment `@droid fix` to apply valid fixes.</sub>
+<sub>Reply to a finding with a question, or comment `/droid fix` to apply valid fixes.</sub>
 
 ---
 
@@ -832,7 +832,7 @@ Check the legacy webhook key lookup, bind verification to the current tenant, an
 
 </details>
 
-<sub>Reply to a finding with a question, or comment `@droid fix` to apply valid fixes.</sub>
+<sub>Reply to a finding with a question, or comment `/droid fix` to apply valid fixes.</sub>
 
 ---
 
@@ -886,7 +886,7 @@ Pre-merge checks:
 
 - ✅ Linked issue: The description links the tracking issue.
 
-<sub>Reply to a finding with a question, or comment `@droid fix` to apply valid fixes.</sub>
+<sub>Reply to a finding with a question, or comment `/droid fix` to apply valid fixes.</sub>
 
 ---
 
@@ -949,7 +949,7 @@ Check the legacy webhook key lookup, bind verification to the current tenant, an
 
 </details>
 
-<sub>Reply to a finding with a question, or comment `@droid fix` to apply valid fixes.</sub>
+<sub>Reply to a finding with a question, or comment `/droid fix` to apply valid fixes.</sub>
 
 ---
 
@@ -1019,7 +1019,7 @@ Check the legacy webhook key lookup, bind verification to the current tenant, an
 
 </details>
 
-<sub>Reply to a finding with a question, or comment `@droid fix` to apply valid fixes.</sub>
+<sub>Reply to a finding with a question, or comment `/droid fix` to apply valid fixes.</sub>
 
 ---
 
@@ -1088,7 +1088,7 @@ Check the legacy webhook key lookup, bind verification to the current tenant, an
 
 </details>
 
-<sub>Reply to a finding with a question, or comment `@droid fix` to apply valid fixes.</sub>
+<sub>Reply to a finding with a question, or comment `/droid fix` to apply valid fixes.</sub>
 
 ---
 

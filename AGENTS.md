@@ -31,7 +31,7 @@ This is a GitHub Action that enables Droid to interact with GitHub PRs and issue
 
 1. **Authentication Setup**: Establishes GitHub token via OIDC or GitHub App
 2. **Permission Validation**: Verifies actor has write permissions
-3. **Trigger Detection**: Evaluates `@droid` mentions or automatic-review flags to determine if Droid should run
+3. **Trigger Detection**: Evaluates `/droid` mentions or automatic-review flags to determine if Droid should run
 4. **Context Creation**: Prepares GitHub context and initial tracking comment
 
 ### Phase 2: Execution (`base-action/`)
@@ -60,7 +60,7 @@ Factory's hosted runs call `github/run-review.sh`, `github/run-autoapprove.sh` a
 
 #### Tag Execution Helpers (`src/tag/`)
 
-- `shouldTriggerTag` detects `@droid` mentions or automatic-review conditions
+- `shouldTriggerTag` detects `/droid` mentions or automatic-review conditions
 - `prepareTagExecution` creates tracking comments and dispatches to commands
 - `commands/fill.ts` and `commands/review.ts` build prompts and allowed tool lists
 
@@ -128,7 +128,7 @@ src/
 
 ### Tag Execution Design
 
-- `shouldTriggerTag` inspects incoming GitHub events for `@droid` mentions or automatic-review triggers
+- `shouldTriggerTag` inspects incoming GitHub events for `/droid` mentions or automatic-review triggers
 - `prepareTagExecution` performs permission checks, creates tracking comments, and delegates to the appropriate command
 - Fill/review command modules gather GitHub data, generate prompts, and configure MCP tools
 

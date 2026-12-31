@@ -195,7 +195,7 @@ describe("command execution isolation and replies", () => {
       command: { command: "unknown", raw: "@droid typo", location: "comment" },
     });
     expect(result.skipped).toBe(true);
-    expect(issueComments[0].body).toContain("@droid review --full");
+    expect(issueComments[0].body).toContain("/droid review --full");
     expect(output("run_code_review")).toBe("false");
     expect(output("droid_args")).toBe("");
   });

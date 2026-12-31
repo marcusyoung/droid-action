@@ -68,7 +68,7 @@ export async function run() {
           run: lifecycle,
           error: failed
             ? stepError.message ||
-              "The review failed. Check the job log and retry with @droid review."
+              "The review failed. Check the job log and retry with /droid review."
             : lifecycle.renderInput
               ? undefined
               : "The review stopped before validated results were posted.",

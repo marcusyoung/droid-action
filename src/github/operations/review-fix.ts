@@ -55,7 +55,7 @@ export async function inspectFixDestination(
   );
   if (!["admin", "write", "maintain"].includes(permission.data.permission)) {
     throw new Error(
-      "@droid fix requires verified write access for the person requesting it",
+      "/droid fix requires verified write access for the person requesting it",
     );
   }
   const pr = (
@@ -66,7 +66,7 @@ export async function inspectFixDestination(
   ).data;
   if (pr.state !== "open" || pr.head.sha !== expectedHead || !pr.head.repo) {
     throw new Error(
-      "The PR is closed, unavailable, or its head changed. Comment @droid fix again on the latest commit.",
+      "The PR is closed, unavailable, or its head changed. Comment /droid fix again on the latest commit.",
     );
   }
   const headOwner = pr.head.repo.owner.login;

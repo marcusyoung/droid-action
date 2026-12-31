@@ -45,16 +45,16 @@ export const GITLAB_COMMAND_HELP = `### Droid commands
 
 | Command | Behavior |
 | --- | --- |
-| \`@droid review\` | Review new changes |
-| \`@droid review --full\` | Review the full MR |
-| \`@droid review <focus>\` | Focus the review |
-| \`@droid security\` / \`@droid review security\` | Security-focused MR review |
-| \`@droid fix\` | Fix the finding in this discussion, or all open findings |
-| \`@droid resolve\` | Resolve open Droid discussions |
-| \`@droid pause\` / \`@droid resume\` | Pause/resume automatic reviews |
-| \`@droid fill\` | Update only Droid's marked description block |
-| \`@droid <question>\` in a Droid discussion | Answer in this discussion |
-| \`@droid help\` | Show this table and effective settings |
+| \`/droid review\` | Review new changes |
+| \`/droid review --full\` | Review the full MR |
+| \`/droid review <focus>\` | Focus the review |
+| \`/droid security\` / \`/droid review security\` | Security-focused MR review |
+| \`/droid fix\` | Fix the finding in this discussion, or all open findings |
+| \`/droid resolve\` | Resolve open Droid discussions |
+| \`/droid pause\` / \`/droid resume\` | Pause/resume automatic reviews |
+| \`/droid fill\` | Update only Droid's marked description block |
+| \`/droid <question>\` in a Droid discussion | Answer in this discussion |
+| \`/droid help\` | Show this table and effective settings |
 
 GitLab note commands need the authenticated pipeline bridge described in the setup guide. Droid never approves or requests changes.`;
 
@@ -216,7 +216,7 @@ export async function dispatchGitlabCommand(options: {
       );
     await respond(
       parsed.command === "pause"
-        ? "Automatic Droid reviews are paused. Comment `@droid resume` to restart."
+        ? "Automatic Droid reviews are paused. Comment `/droid resume` to restart."
         : "Automatic Droid reviews resumed; the automatic-run budget was reset.",
     );
     return { handled: true };
@@ -239,7 +239,7 @@ export async function dispatchGitlabCommand(options: {
     (parsed.command === "fix" || parsed.command === "fill" || thread)
   ) {
     await respond(
-      `Hosted GitLab reviews run review commands only, so \`@droid ${parsed.command === "fix" || parsed.command === "fill" ? parsed.command : "<question>"}\` was not run. Comment \`@droid review\` to request a review.`,
+      `Hosted GitLab reviews run review commands only, so \`/droid ${parsed.command === "fix" || parsed.command === "fill" ? parsed.command : "<question>"}\` was not run. Comment \`/droid review\` to request a review.`,
     );
     return { handled: true };
   }

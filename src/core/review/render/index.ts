@@ -403,8 +403,8 @@ export function friendlyReviewError(
   const unit = platform === "gitlab" ? "MR" : "PR";
   // Bitbucket and Azure DevOps reviews run only from CI, with no comment trigger.
   const ciOnly = platform === "bitbucket" || platform === "azure-devops";
-  const retry = ciOnly ? "re-run the pipeline" : "comment `@droid review`";
-  const retryFirst = ciOnly ? "Re-run the pipeline" : "Comment `@droid review`";
+  const retry = ciOnly ? "re-run the pipeline" : "comment `/droid review`";
+  const retryFirst = ciOnly ? "Re-run the pipeline" : "Comment `/droid review`";
   const unexpected = {
     message: "An unexpected error stopped the review.",
     retry: `Check the job details, then ${retry} to retry.`,
@@ -460,7 +460,7 @@ export function friendlyReviewError(
         // The failed head can already count as reviewed, so a plain retry may be skipped.
         retry: ciOnly
           ? `${retryFirst} to retry.`
-          : "Comment `@droid review --full` to retry.",
+          : "Comment `/droid review --full` to retry.",
       };
     case "diff_unavailable":
       return {
@@ -622,7 +622,7 @@ function reviewSummaryBody(
   if (input.state === "skipped")
     return [
       markers,
-      `> [!IMPORTANT]\n> **Review skipped:** ${prose(input.skipReason ?? "No review was needed.")}\n>\n> Comment \`@droid review --full\` to request a full review.${input.jobUrl ? ` ${link("View job", input.jobUrl)}` : ""}`,
+      `> [!IMPORTANT]\n> **Review skipped:** ${prose(input.skipReason ?? "No review was needed.")}\n>\n> Comment \`/droid review --full\` to request a full review.${input.jobUrl ? ` ${link("View job", input.jobUrl)}` : ""}`,
       notice,
       previousReview(input),
       compactionNotice,
@@ -719,7 +719,7 @@ function reviewSummaryBody(
     !selected(input, "details") ? transparency(input, findings) : "",
     !selected(input, "details") ? footer(input) : "",
     findings.length
-      ? "<sub>Reply to a finding with a question, or comment `@droid fix` to apply valid fixes.</sub>"
+      ? "<sub>Reply to a finding with a question, or comment `/droid fix` to apply valid fixes.</sub>"
       : "",
     compactionNotice,
     selected(input, "findings") && factoryFixEnabled && findings.length

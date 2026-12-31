@@ -507,7 +507,7 @@ async function run(): Promise<void> {
     !config.automatic_review && automatic
       ? "automatic review is disabled"
       : mr.draft && automatic && !config.review_drafts
-        ? "draft MR. Comment @droid review to run anyway."
+        ? "draft MR. Comment /droid review to run anyway."
         : plan.skipReason;
   // Whether this MR was reviewed before, in any scope, not the scope's own
   // coverage: a scope switch is still a push to a reviewed MR.

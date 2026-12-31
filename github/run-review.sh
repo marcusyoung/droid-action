@@ -8,7 +8,7 @@
 #
 # before runs prepare.ts on the event. The session's prompt is
 # $RUNNER_TEMP/droid-prompts/droid-prompt.txt. For a review and for
-# `@droid security --full`, the REVIEW_MODEL= and REASONING_EFFORT= lines of
+# `/droid security --full`, the REVIEW_MODEL= and REASONING_EFFORT= lines of
 # $RUNNER_TEMP/github-review/state hold the model prepare chose. For a review,
 # its REVIEW_BASE_SHA= line holds the PR's base commit, which before fetches
 # with its REVIEW.md files: run the session's droid with that commit as
@@ -16,8 +16,8 @@
 # REVIEW.md from the PR under review. When the line is empty, use 40 zeros,
 # a commit that never resolves, so the CLI skips REVIEW.md. validate runs
 # a review's validator pass, and after posts the review and closes the Droid
-# Review check. For `@droid fix`, a question in a Droid finding's thread,
-# `@droid fill` and `@droid security --full`, the session writes its result
+# Review check. For `/droid fix`, a question in a Droid finding's thread,
+# `/droid fill` and `/droid security --full`, the session writes its result
 # where the prompt says, and after publishes it.
 #
 # Every part needs GITHUB_REPOSITORY (owner/repo), GITHUB_RUN_ID and
@@ -307,7 +307,7 @@ validate() {
   use_work_dir "$(mktemp -d)"
   load_prepared
   if [ -n "$COMMAND_MODE" ]; then
-    echo "@droid $COMMAND_MODE has no validator pass; nothing to do."
+    echo "/droid $COMMAND_MODE has no validator pass; nothing to do."
     exit 0
   fi
   # As action.yml skips its validator step after a failed session step.

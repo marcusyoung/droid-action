@@ -1,0 +1,34 @@
+name: Slash trigger regression tests
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          persist-credentials: false
+      - uses: oven-sh/setup-bun@735343b667d3e6f658f44d0eca948eb6282f2b76
+        with:
+          bun-version: 1.4.5
+      - run: bun install --frozen-lockfile --ignore-scripts
+      - run: bun run typecheck
+      - name: Test review and command entry points
+        run: >-
+          bun test
+          ./test/review
+          ./test/trigger-validation.test.ts
+          ./test/core/review
+          ./test/github/autoapprove/run-plan.test.ts
+          ./test/gitlab/context.test.ts
+          ./test/gitlab/review-ux-failure.test.ts
+          ./src/github/utils/command-parser.test.ts
+          ./src/github/validation/trigger-commands.test.ts
